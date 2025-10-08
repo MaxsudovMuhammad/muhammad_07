@@ -1,2 +1,3 @@
-# muhammad_07
-Github Profile
+# Muhammad Maxsudbekov
+
+I'm a student of [Hancom Academy](https://github.com/hancom-academy), learning full-stack development.
